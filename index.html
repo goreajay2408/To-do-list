@@ -1,80 +1,24 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>To-do Lists</title>
-<style>
-  body{
-font-family: Arial;
-background:#f2f2f2;
-text-align:center;
-}
-
-.container{
-background:white;
-width:300px;
-margin:auto;
-margin-top:50px;
-padding:20px;
-border-radius:10px;
-}
-
-input{
-padding:8px;
-width:65%;
-}
-
-button{
-padding:8px;
-}
-
-li{
-list-style:none;
-padding:10px;
-border-bottom:1px solid #ddd;
-cursor:pointer;
-}
-</style>
+<title>Todo List</title>
+<link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
 <div class="container">
 
-<h1>Todo List</h1>
+<h2>Todo List</h2>
 
-<input id="taskInput" type="text" placeholder="Enter task">
+<input id="taskInput" placeholder="Enter task">
 <button onclick="addTask()">Add</button>
 
 <ul id="taskList"></ul>
 
 </div>
 
-<script >
-  function addTask(){
-
-let input = document.getElementById("taskInput")
-
-let task = input.value
-
-if(task === ""){
-alert("Please enter task")
-return
-}
-
-let li = document.createElement("li")
-
-li.textContent = task
-
-li.onclick = function(){
-li.style.textDecoration = "line-through"
-}
-
-document.getElementById("taskList").appendChild(li)
-
-input.value = ""
-
-}
-</script>
+<script src="script.js"></script>
 
 </body>
 </html>
